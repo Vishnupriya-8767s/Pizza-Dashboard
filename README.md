@@ -28,11 +28,16 @@ Key Insights
 •	Sales Trends:
 
 o	Fridays are peak order days (3.5K orders).
+
 o	July recorded the highest monthly orders (1935), October the lowest (1646).
+
 •	Customer Preferences:
 o	Large pizzas dominate sales (45.9%).
+
 o	Classic and Supreme categories lead with ~26% each.
+
 •	Product Performance:
 o	Best Sellers: Classic Deluxe Pizza (top in orders & quantity), Thai Chicken & Barbecue Chicken (top in revenue).
+
 o	Underperformers: Brie Carre Pizza and Spinach-based pizzas consistently rank lowest.
 
